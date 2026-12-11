@@ -208,11 +208,14 @@ BerryDINO supports the following DINOv3 backbones:
 The BerryDINO manuscript and formal citation information will be added after publication.
 
 ```bibtex
-@article{berrydino,
-  title   = {BerryDINO: A Hierarchical DINOv3 Framework for Preharvest Blueberry Fruit and Postharvest Bruise Segmentation},
-  author  = {Wang, Rui-Feng and Li, Changying and Chen, Yue},
-  journal = {Smart Agricultural Technology},
-  year    = {Accepted}
+@article{wang2026berrydino,
+  title={BerryDINO: A Hierarchical DINOv3 Framework for Preharvest Blueberry Fruit and Postharvest Bruise Segmentation},
+  author={Wang, Rui-Feng and Li, Changying and Chen, Yue},
+  journal={Smart Agricultural Technology},
+  volume={15},
+  pages={102769},
+  year={2026},
+  publisher={Elsevier}
 }
 ```
 
