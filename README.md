@@ -2,6 +2,8 @@
 
 BerryDINO is a DINOv3-based semantic segmentation framework developed for blueberry vision applications, spanning harvest-stage fruit segmentation and postharvest bruise segmentation.
 
+**Paper:** [BerryDINO: A hierarchical DINOv3 framework for preharvest blueberry fruit and postharvest bruise segmentation](https://www.sciencedirect.com/science/article/pii/S2772375526009925), *Smart Agricultural Technology*, 15, 102769 (2026).
+
 BerryDINO uses a frozen DINOv3 backbone together with three task-specific modules:
 
 - Adaptive Layer-Scale Aggregation (ALSA);
@@ -205,7 +207,7 @@ BerryDINO supports the following DINOv3 backbones:
 
 ## Citation
 
-The BerryDINO manuscript and formal citation information will be added after publication.
+If you find BerryDINO useful, please cite our [paper](https://www.sciencedirect.com/science/article/pii/S2772375526009925):
 
 ```bibtex
 @article{wang2026berrydino,
@@ -215,6 +217,7 @@ The BerryDINO manuscript and formal citation information will be added after pub
   volume={15},
   pages={102769},
   year={2026},
+  doi={10.1016/j.atech.2026.102769},
   publisher={Elsevier}
 }
 ```
